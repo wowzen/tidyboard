@@ -1,1 +1,1 @@
-da7d349b362403bae33ccfa221df7c841d916042c5ee722217b7fcc9087bdd5c  TidyBoard-1.0.0-arm64-mac.zip
+ba12d27bfe7efb816163e6d37ad5b2f48b6be8d3e46f2f6839bf8dfcea19d466  TidyBoard-1.0.0-arm64-mac.zip
