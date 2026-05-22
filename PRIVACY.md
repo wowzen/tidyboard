@@ -2,7 +2,7 @@
 
 Effective date: 2026-05-22
 
-MacFences is designed as a local macOS desktop utility.
+TidyBoard is designed as a local macOS desktop utility.
 
 ## Data Handling
 
@@ -16,7 +16,7 @@ In the current Alpha build:
 
 ## Local Files
 
-MacFences creates and manages local desktop section folders, typically under:
+TidyBoard creates and manages local desktop section folders, currently under:
 
 ```text
 ~/Desktop/MacFences/
@@ -31,4 +31,3 @@ The current build does not rely on a cloud backend.
 ## Contact
 
 For Alpha testing feedback, please use GitHub Issues in this repository.
-

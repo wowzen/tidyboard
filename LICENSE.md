@@ -1,8 +1,8 @@
-# MacFences Binary License
+# TidyBoard Binary License
 
 Copyright (c) 2026 zy. All rights reserved.
 
-This repository distributes compiled binary builds of MacFences for evaluation and personal use.
+This repository distributes compiled binary builds of TidyBoard for evaluation and personal use.
 
 You may:
 
@@ -19,4 +19,3 @@ You may not, without prior written permission:
 The software is provided "as is", without warranty of any kind. Use it at your own risk, especially during the Alpha testing stage.
 
 This license applies only to the binary distribution repository. It does not grant any license to the unpublished source code.
-

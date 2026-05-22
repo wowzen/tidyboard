@@ -1,8 +1,8 @@
-# MacFences Alpha Release Notes
+# TidyBoard Alpha Release Notes
 
 ## v0.1.0-alpha.1
 
-This is the first GitHub Alpha test release of MacFences.
+This is the first GitHub Alpha test release of TidyBoard.
 
 ### Included
 
@@ -23,12 +23,11 @@ This is the first GitHub Alpha test release of MacFences.
 
 ### Install
 
-1. Download `MacFences-1.0.0-arm64-mac.zip` from GitHub Releases.
+1. Download `TidyBoard-1.0.0-arm64-mac.zip` from GitHub Releases.
 2. Unzip the package.
-3. Move `MacFences.app` to Applications if desired.
+3. Move `TidyBoard.app` to Applications if desired.
 4. If macOS blocks launch, use Finder right-click, then choose Open.
 
 ### Integrity
 
 Verify the package with `SHA256SUMS.txt`.
-
